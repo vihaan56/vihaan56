@@ -90,15 +90,21 @@ A professional digital portfolio showcasing makeup services, bridal transformati
 
 ---
 
+
 ## 05 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vihaan56&bg_color=0d1117&color=9ca3af&line=8b949e&point=ffffff&area=true&hide_border=true" width="100%" />
+### Consistency over perfection.
+
+My coding journey, one contribution at a time.
+
+[![GitHub](https://img.shields.io/badge/View_My_Contributions-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/vihaan56)
 
 </div>
 
 ---
+
 
 ## 06 / LET'S CONNECT
 
