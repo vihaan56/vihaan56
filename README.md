@@ -16,24 +16,6 @@
   &nbsp; • &nbsp;
   <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
   &nbsp; • &nbsp;
-  
-<div align="center">
-
-<h1>VIHAAN CHHABRA</h1>
-
-<h3>Software Developer | AI & ML Enthusiast</h3>
-
-<p>
-  Building practical solutions through code.
-  <br/>
-  Learning, developing and exploring new technologies.
-</p>
-
-<p>
-  <a href="https://github.com/vihaan56">GitHub</a>
-  &nbsp; • &nbsp;
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
-  &nbsp; • &nbsp;
   <a href="YOUR_PORTFOLIO_URL">Portfolio</a>
   &nbsp; • &nbsp;
   <a href="YOUR_PORTFOLIO_URL">Leetcode</a>
@@ -42,14 +24,6 @@
 </div>
 
 ---
-
-  
-</p>
-
-</div>
-
----
-
 
 
 ## 01 / INTRODUCTION
