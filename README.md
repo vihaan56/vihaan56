@@ -1,6 +1,8 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=Vihaan%20Chhabra&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Software%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=16&descAlignY=65&descColor=c9d1d9" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:374151&height=180&section=header&text=Vihaan%20Chhabra&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Software%20Developer%20%7C%20AI%20%26%20ML&descSize=16&descAlignY=65" width="100%" alt="Vihaan Chhabra"/>
+
 
 <br/>
 
