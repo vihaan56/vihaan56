@@ -1,20 +1,29 @@
- <div align="center">
 
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:374151&height=180&section=header&text=Vihaan%20Chhabra&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Software%20Developer%20%7C%20AI%20%26%20ML&descSize=16&descAlignY=65" width="100%" alt="Vihaan Chhabra"/>
+<h1>VIHAAN CHHABRA</h1>
 
+<h3>Software Developer | AI & ML Enthusiast</h3>
 
-<br/>
+<p>
+  Building practical solutions through code.
+  <br/>
+  Learning, developing and exploring new technologies.
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=550&lines=Building+ideas+into+real+products.;Learning+DSA+and+Full+Stack+Development.;Exploring+AI%2FML+and+software+engineering.)](https://git.io/typing-svg)
-
-<br/>
-
-[GitHub](https://github.com/vihaan56) &nbsp; · &nbsp; [LinkedIn](YOUR_LINKEDIN_URL) &nbsp; · &nbsp; [Portfolio](YOUR_PORTFOLIO_URL)
+<p>
+  <a href="https://github.com/vihaan56">GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="YOUR_PORTFOLIO_URL">Portfolio</a>
+</p>
 
 </div>
 
 ---
+
+
 
 ## 01 / INTRODUCTION
 
